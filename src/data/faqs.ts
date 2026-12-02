@@ -89,10 +89,6 @@ export const FAQ_CATEGORIES: FaqCategory[] = [
     items: [
       HOME_FAQS[4],
       {
-        q: "Can I buy or pay for a subscription through this website?",
-        a: "No. This website does not sell subscriptions or take payments. RadioMXCare provides customer support and guidance only.",
-      },
-      {
         q: "What happens when a trial ends?",
         a: "Trial terms vary by vehicle and offer. Call us and we will help you understand what to look for and who to ask about your specific trial.",
       },

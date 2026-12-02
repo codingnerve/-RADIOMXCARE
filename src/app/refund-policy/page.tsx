@@ -19,12 +19,6 @@ const sections: LegalSection[] = [
     ],
   },
   {
-    title: "No sales through this website",
-    body: [
-      "This website does not sell subscriptions, hardware or vehicles, and does not process payments or orders.",
-    ],
-  },
-  {
     title: "Cancellations",
     body: [
       "We do not sell subscriptions or plans, and you can stop using our support at any time. Contacting RadioMXCare does not cancel anything you have with another company.",

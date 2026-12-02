@@ -22,7 +22,6 @@ const sections: LegalSection[] = [
     body: [
       "RadioMXCare provides telephone and email customer support and general guidance for drivers with car satellite radio questions, including activation, reception, channels, subscriptions and troubleshooting.",
       DISCLAIMER,
-      "This website does not sell subscriptions, hardware or vehicles, and does not process payments.",
     ],
   },
   {
