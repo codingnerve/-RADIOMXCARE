@@ -1,0 +1,266 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------
+   RadioMXCare design system
+   Idea: the tuner dial. Fine ruler ticks, a single "needle" accent,
+   deep midnight surfaces and one warm highlight reserved for the call CTA.
+------------------------------------------------------------------- */
+
+@theme {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  /* Midnight navy scale */
+  --color-ink: #050b1a;
+  --color-navy-950: #070e22;
+  --color-navy-900: #0b1631;
+  --color-navy-800: #112048;
+  --color-navy-700: #1a2e63;
+  --color-navy-600: #2a4287;
+
+  /* Electric blue */
+  --color-signal-300: #8fb0ff;
+  --color-signal-400: #5b8cff;
+  --color-signal-500: #1e63ff;
+  --color-signal-600: #1550d6;
+  --color-signal-700: #0f3fa8;
+
+  /* Cyan accent + warm highlight (call CTA on dark) */
+  --color-cyan-400: #2fd4f2;
+  --color-cyan-500: #12b8d8;
+  --color-amber: #ffb547;
+  --color-amber-600: #f59e0b;
+
+  /* Neutrals (cool) */
+  --color-mist: #f2f5fa;
+  --color-mist-2: #e8edf6;
+  --color-line: #dce3ef;
+  --color-body: #44526f;
+  --color-muted-on-dark: #a9b6d3;
+
+  --radius-xs: 3px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+
+  --shadow-lift: 0 1px 0 rgba(7, 14, 34, 0.04), 0 18px 40px -22px rgba(7, 14, 34, 0.35);
+  --shadow-call: 0 10px 30px -10px rgba(255, 181, 71, 0.55);
+
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background: #fff;
+    color: var(--color-body);
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.65;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-navy-950);
+    letter-spacing: -0.02em;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  ::selection {
+    background: var(--color-signal-500);
+    color: #fff;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-signal-400);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  .on-dark :focus-visible {
+    outline-color: var(--color-cyan-400);
+  }
+  a,
+  button,
+  summary,
+  [role="button"] {
+    touch-action: manipulation;
+  }
+}
+
+@layer components {
+  /* Page shell: consistent gutters, 1280 max */
+  .shell {
+    width: 100%;
+    max-width: 80rem;
+    margin-inline: auto;
+    padding-inline: 1.25rem;
+  }
+  @media (min-width: 640px) {
+    .shell {
+      padding-inline: 2rem;
+    }
+  }
+  @media (min-width: 1024px) {
+    .shell {
+      padding-inline: 3rem;
+    }
+  }
+
+  /* Fine tuner ruler: minor tick every 10px, major every 50px */
+  .ruler {
+    height: 14px;
+    background-image:
+      linear-gradient(to right, currentColor 1px, transparent 1px),
+      linear-gradient(to right, currentColor 1px, transparent 1px);
+    background-size: 10px 6px, 50px 14px;
+    background-position: left bottom, left bottom;
+    background-repeat: repeat-x;
+    opacity: 0.35;
+  }
+  .ruler-lg {
+    height: 22px;
+    background-image:
+      linear-gradient(to right, currentColor 1px, transparent 1px),
+      linear-gradient(to right, currentColor 1.5px, transparent 1.5px);
+    background-size: 12px 8px, 60px 22px;
+    background-position: left bottom, left bottom;
+    background-repeat: repeat-x;
+    opacity: 0.4;
+  }
+
+  /* Eyebrow label */
+  .eyebrow {
+    font-family: var(--font-display);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+  }
+
+  /* Display type helpers */
+  .display-xl {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.035em;
+    line-height: 1.02;
+    font-size: clamp(2.5rem, 5.6vw, 4.875rem);
+  }
+  .display-lg {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+    line-height: 1.06;
+    font-size: clamp(2rem, 4.2vw, 3.5rem);
+  }
+  .display-md {
+    font-family: var(--font-display);
+    font-weight: 800;
+    letter-spacing: -0.025em;
+    line-height: 1.12;
+    font-size: clamp(1.625rem, 2.6vw, 2.25rem);
+  }
+  .lede {
+    font-size: clamp(1.0625rem, 1.3vw, 1.25rem);
+    line-height: 1.6;
+  }
+
+  /* Tabular numbers for phone display */
+  .tnum {
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+  }
+
+  /* Photo treatments */
+  .photo-night::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    pointer-events: none;
+    background:
+      linear-gradient(90deg, rgba(7, 14, 34, 0.92) 0%, rgba(7, 14, 34, 0.35) 45%, rgba(7, 14, 34, 0) 70%),
+      linear-gradient(0deg, rgba(7, 14, 34, 0.75) 0%, rgba(7, 14, 34, 0) 35%);
+  }
+}
+
+@layer utilities {
+  /* Distinctive section edges: a shallow slant instead of a flat cut */
+  .edge-slant-bottom {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 2.5rem), 0 100%);
+  }
+  .edge-slant-top {
+    clip-path: polygon(0 2.5rem, 100% 0, 100% 100%, 0 100%);
+  }
+  .edge-slant-bottom-rev {
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 2.5rem));
+  }
+  .edge-slant-both {
+    clip-path: polygon(0 2.5rem, 100% 0, 100% calc(100% - 2.5rem), 0 100%);
+  }
+  @media (min-width: 1024px) {
+    .edge-slant-bottom {
+      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 4.5rem), 0 100%);
+    }
+    .edge-slant-top {
+      clip-path: polygon(0 4.5rem, 100% 0, 100% 100%, 0 100%);
+    }
+    .edge-slant-bottom-rev {
+      clip-path: polygon(0 0, 100% 0, 100% 100%, 0 calc(100% - 4.5rem));
+    }
+    .edge-slant-both {
+      clip-path: polygon(0 4.5rem, 100% 0, 100% calc(100% - 4.5rem), 0 100%);
+    }
+  }
+
+  /* Hero image: angled leading edge on large screens */
+  .hero-photo-clip {
+    clip-path: none;
+  }
+  @media (min-width: 1024px) {
+    .hero-photo-clip {
+      clip-path: polygon(14% 0, 100% 0, 100% 100%, 0 100%);
+    }
+  }
+
+  .bg-grid-dark {
+    background-image:
+      linear-gradient(to right, rgba(143, 176, 255, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(143, 176, 255, 0.07) 1px, transparent 1px);
+    background-size: 64px 64px;
+  }
+}
+
+/* Sticky header offset for in-page anchors */
+[id] {
+  scroll-margin-top: 6.5rem;
+}
+
+@keyframes eq-bar {
+  0%, 100% { transform: scaleY(0.35); }
+  50% { transform: scaleY(1); }
+}
+@keyframes ping-ring {
+  0% { transform: scale(0.6); opacity: 0.55; }
+  100% { transform: scale(1.9); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
