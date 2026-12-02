@@ -39,6 +39,7 @@ export const FOOTER_LINKS = {
   information: [
     { label: "FAQ", href: "/faq" },
     { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Refund & Cancellation", href: "/refund-policy" },
     { label: "Terms & Conditions", href: "/terms-and-conditions" },
   ],
 } as const;
