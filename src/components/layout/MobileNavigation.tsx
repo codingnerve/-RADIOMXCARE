@@ -5,6 +5,7 @@ import { useEffect, useRef } from "react";
 import { AnimatePresence, m } from "framer-motion";
 import { Mail, Phone } from "lucide-react";
 import { NAV_LINKS, SITE } from "@/data/site";
+import { Logo } from "@/components/ui/Logo";
 import { cn } from "@/lib/utils";
 
 type Props = {
@@ -75,7 +76,9 @@ export function MobileNavigation({ open, pathname, onClose }: Props) {
             transition={{ duration: 0.28, ease: [0.22, 1, 0.36, 1] }}
           >
             <div className="shell flex items-center justify-between pb-2 pt-4">
-              <span className="eyebrow text-signal-300">Menu</span>
+              <Link href="/" onClick={onClose} aria-label="RadioMXCare home" className="rounded-sm">
+                <Logo tone="white" className="h-8 sm:h-8 xl:h-8" />
+              </Link>
               <button
                 type="button"
                 onClick={onClose}

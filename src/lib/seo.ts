@@ -51,7 +51,7 @@ export const organizationLd = {
   "@id": `${SITE.url}/#organization`,
   name: SITE.name,
   url: SITE.url,
-  logo: `${SITE.url}/logos/radiomxcare-mark.svg`,
+  logo: `${SITE.url}/logos/radiomxcare-logo.png`,
   description: SITE.description,
   email: SITE.email.address,
   telephone: SITE.phone.e164,

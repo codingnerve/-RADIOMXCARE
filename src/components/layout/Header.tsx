@@ -34,7 +34,7 @@ export function Header() {
     >
       <div className="shell flex h-[4.25rem] items-center justify-between gap-6 lg:h-20">
         <Link href="/" aria-label="RadioMXCare home" className="shrink-0 rounded-sm">
-          <Logo />
+          <Logo priority />
         </Link>
 
         <nav aria-label="Primary" className="hidden lg:block">
