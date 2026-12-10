@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Inter, Manrope } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { SITE } from "@/data/site";
 import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
@@ -87,6 +88,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           <Footer />
         </MotionProvider>
         <JsonLd data={[organizationLd, websiteLd]} />
+        <Script id="gtm-init" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
+        <Script
+          id="gtm-loader"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TM73G2CG"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
