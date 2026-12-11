@@ -5,9 +5,9 @@ export const SITE = {
   description:
     "RadioMXCare is an independent customer support service for drivers who need help with car satellite radio activation, reception, missing channels, and subscription questions.",
   phone: {
-    display: "(866) 320-0078",
-    href: "tel:+18663200078",
-    e164: "+18663200078",
+    display: "(844) 449-1822",
+    href: "tel:+18444491822",
+    e164: "+18444491822",
   },
   email: {
     address: "support@radiomxcare.com",

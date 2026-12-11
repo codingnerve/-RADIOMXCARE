@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     template: "%s | RadioMXCare",
   },
   description:
-    "Independent customer support for car satellite radio: activation, reactivation, missing channels, signal problems and subscription questions. Call (866) 320-0078.",
+    "Independent customer support for car satellite radio: activation, reactivation, missing channels, signal problems and subscription questions. Call (844) 449-1822.",
   applicationName: SITE.name,
   keywords: [
     "car satellite radio support",
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
     siteName: SITE.name,
     title: "RadioMXCare | Car Satellite Radio Support",
     description:
-      "Help with satellite radio activation, reception, channels and subscriptions. Talk to the RadioMXCare support team at (866) 320-0078.",
+      "Help with satellite radio activation, reception, channels and subscriptions. Talk to the RadioMXCare support team at (844) 449-1822.",
     locale: "en_US",
     images: [OG_IMAGE],
   },
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "RadioMXCare | Car Satellite Radio Support",
     description:
-      "Help with satellite radio activation, reception, channels and subscriptions. Call (866) 320-0078.",
+      "Help with satellite radio activation, reception, channels and subscriptions. Call (844) 449-1822.",
     images: [OG_IMAGE.url],
   },
   formatDetection: { telephone: true, email: true, address: false },

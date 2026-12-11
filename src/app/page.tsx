@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     absolute: "RadioMXCare | Car Satellite Radio Support & Activation Help",
   },
   description:
-    "Independent customer support for car satellite radio: activation help, signal and reception guidance, missing channels and subscription questions. Call (866) 320-0078.",
+    "Independent customer support for car satellite radio: activation help, signal and reception guidance, missing channels and subscription questions. Call (844) 449-1822.",
   alternates: { canonical: "https://radiomxcare.com" },
 };
 
