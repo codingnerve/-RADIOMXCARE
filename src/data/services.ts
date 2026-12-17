@@ -66,7 +66,7 @@ export const SERVICES: Service[] = [
       "Car infotainment display showing a music playlist above the climate controls",
     metaTitle: "Satellite Radio Activation Assistance",
     metaDescription:
-      "Need help activating or reactivating your car's satellite radio? Call RadioMXCare at (844) 449-1822 for friendly guidance on activation questions.",
+      "Need help activating or reactivating your car's satellite radio? Call RadioMXCare at (866) 320-0078 for friendly guidance on activation questions.",
     keywords: [
       "satellite radio activation assistance",
       "car satellite radio activation",
@@ -136,7 +136,7 @@ export const SERVICES: Service[] = [
     imageAlt: "Close-up of a small mast antenna on the body of a vehicle",
     metaTitle: "Satellite Radio Signal & Reception Help",
     metaDescription:
-      "Satellite radio cutting out or showing a signal message? RadioMXCare offers guidance on reception problems and antenna concerns. Call (844) 449-1822.",
+      "Satellite radio cutting out or showing a signal message? RadioMXCare offers guidance on reception problems and antenna concerns. Call (866) 320-0078.",
     keywords: [
       "satellite radio signal problems",
       "car satellite radio reception",
@@ -207,7 +207,7 @@ export const SERVICES: Service[] = [
       "Dashboard with a navigation display, air vents and warm orange interior lighting",
     metaTitle: "Missing Satellite Radio Channels Help",
     metaDescription:
-      "Missing satellite radio channels or an unexpected lineup? RadioMXCare helps you understand channel issues. Call (844) 449-1822 for guidance.",
+      "Missing satellite radio channels or an unexpected lineup? RadioMXCare helps you understand channel issues. Call (866) 320-0078 for guidance.",
     keywords: [
       "missing satellite radio channels",
       "satellite radio channel lineup help",
@@ -278,7 +278,7 @@ export const SERVICES: Service[] = [
       "Car dashboard with a radio display, climate controls and glowing red dials",
     metaTitle: "Satellite Radio Subscription Assistance",
     metaDescription:
-      "Questions about your satellite radio subscription? RadioMXCare helps drivers understand plans, renewals and account enquiries. Call (844) 449-1822.",
+      "Questions about your satellite radio subscription? RadioMXCare helps drivers understand plans, renewals and account enquiries. Call (866) 320-0078.",
     keywords: [
       "satellite radio subscription assistance",
       "satellite radio account help",
@@ -348,7 +348,7 @@ export const SERVICES: Service[] = [
     imageAlt: "Close-up of a vintage single-DIN car radio with two control knobs",
     metaTitle: "Satellite Radio Troubleshooting Support",
     metaDescription:
-      "Satellite radio not working as expected? RadioMXCare offers troubleshooting guidance for common receiver and radio issues. Call (844) 449-1822.",
+      "Satellite radio not working as expected? RadioMXCare offers troubleshooting guidance for common receiver and radio issues. Call (866) 320-0078.",
     keywords: [
       "satellite radio troubleshooting",
       "car radio customer support",
