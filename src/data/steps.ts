@@ -3,7 +3,7 @@ export const STEPS = [
     n: "01",
     title: "Get in Touch",
     short: "Call RadioMXCare using the displayed support number.",
-    long: "Call (866) 320-0078 from anywhere on your phone, or send us an email if you prefer. If you can, be near your vehicle so you can read the radio display. It is not a requirement, just a convenience.",
+    long: "Call (866) 942-7070 from anywhere on your phone, or send us an email if you prefer. If you can, be near your vehicle so you can read the radio display. It is not a requirement, just a convenience.",
   },
   {
     n: "02",

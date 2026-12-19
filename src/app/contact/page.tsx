@@ -14,7 +14,7 @@ import { absoluteUrl } from "@/lib/utils";
 export const metadata: Metadata = buildMetadata({
   title: "Contact RadioMXCare",
   description:
-    "Contact RadioMXCare for car satellite radio support. Call (866) 320-0078, email support@radiomxcare.com, or send us a message using the contact form.",
+    "Contact RadioMXCare for car satellite radio support. Call (866) 942-7070, email support@radiomxcare.com, or send us a message using the contact form.",
   path: "/contact",
   keywords: ["car radio customer support", "satellite radio support phone number"],
 });

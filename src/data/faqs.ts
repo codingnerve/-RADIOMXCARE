@@ -3,7 +3,7 @@ import type { FaqCategory, FaqItem } from "@/types";
 export const HOME_FAQS: FaqItem[] = [
   {
     q: "How can I contact RadioMXCare?",
-    a: "The quickest way is to call (866) 320-0078 and speak with our support team. You can also email support@radiomxcare.com or use the contact form on our Contact page.",
+    a: "The quickest way is to call (866) 942-7070 and speak with our support team. You can also email support@radiomxcare.com or use the contact form on our Contact page.",
   },
   {
     q: "Can I get help with satellite radio activation?",
